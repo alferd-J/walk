@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WALK Apparel — Seasonal styles. Everyday comfort.</title>
+  <meta name="claude:search" content="A clothing brand website for WALK Apparel with a shop, product pages, cart and checkout, lookbook gallery, about and contact pages. Visitors browse streetwear by category, add sizes to a cart, place orders and create an account. Clean black-and-white fashion design with large product photos, like an online apparel store.">
+  <meta name="description" content="WALK Apparel: minimal, sustainable streetwear and everyday essentials from Cagayan De Oro City.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/logo-mark.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-text">
+          <p class="eyebrow">New season · Drop 04</p>
+          <h1>Seasonal styles. <em>Everyday</em> comfort.</h1>
+          <p>Minimal, sustainable, and made to wear. Discover our latest collection — versatile pieces for every day.</p>
+          <div class="actions">
+            <a class="btn" href="shop.html">Explore collection <span class="arr">→</span></a>
+            <a class="btn ghost" href="lookbook.html">View lookbook</a>
+          </div>
+          <div class="hero-stats">
+            <div><b>₱2,000+</b><span>Free shipping</span></div>
+            <div><b>30 days</b><span>Easy returns</span></div>
+            <div><b>Since 2025</b><span>Made in CDO</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img class="main" src="img/hoodie-911.jpg" alt="Model wearing the Lowkey 911 graphic hoodie on a city street">
+          <img class="sub" src="img/cross-pants.jpg" alt="Cross print wide-leg pants">
+          <a class="tag" href="product.html?id=1"><b>Lowkey 911 Hoodie</b>New drop · ₱1,450</a>
+        </div>
+      </div>
+      <span class="scroll-cue" aria-hidden="true"></span>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true"><div class="track">
+      <span>New drop 04</span><span class="outline">Free shipping over ₱2,000</span><span>Sustainably sourced</span><span class="outline">30-day returns</span><span>Made in CDO</span><span class="outline">Walk your way</span>
+      <span>New drop 04</span><span class="outline">Free shipping over ₱2,000</span><span>Sustainably sourced</span><span class="outline">30-day returns</span><span>Made in CDO</span><span class="outline">Walk your way</span>
+    </div></div>
+
+    <!-- CATEGORIES -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head reveal"><h2>Shop by category</h2><a href="shop.html">See all</a></div>
+        <div class="cats">
+          <a class="cat reveal" href="shop.html?cat=Shirts"><img src="img/tee-black-logo.jpg" alt="Black logo tee" loading="lazy"><span>Shirts<small>Tees, long sleeves, shirts</small></span></a>
+          <a class="cat reveal" href="shop.html?cat=Outerwear"><img src="img/leather-jacket.jpg" alt="Leather biker jacket" loading="lazy"><span>Outerwear<small>Hoodies & jackets</small></span></a>
+          <a class="cat reveal" href="shop.html?cat=Pants"><img src="img/jeans-dark.jpg" alt="Dark jeans" loading="lazy"><span>Pants<small>Denim & wide-leg</small></span></a>
+          <a class="cat reveal" href="shop.html?cat=Accessories"><img src="img/cap-white.jpg" alt="White trucker cap" loading="lazy"><span>Accessories<small>Caps, bags, beanies</small></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="section tight">
+      <div class="container">
+        <div class="sec-head reveal"><div><p class="eyebrow">Just landed</p><h2>New arrivals</h2></div><a href="shop.html">Shop all</a></div>
+        <div class="grid" id="new-arrivals"></div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section tight">
+      <div class="container features">
+        <article class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div><div><h3>Free shipping</h3><p>On orders over ₱2,000.</p></div></article>
+        <article class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15z"/><path d="M5 19 13 11"/></svg></div><div><h3>Sustainably sourced</h3><p>Eco-friendly materials and ethical production.</p></div></article>
+        <article class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12a4 4 0 0 1 0 8H8"/><path d="m8 5-4 4 4 4"/></svg></div><div><h3>Easy returns</h3><p>30-day hassle-free returns.</p></div></article>
+      </div>
+    </section>
+
+    <!-- STORY BANNER -->
+    <section class="section tight">
+      <div class="container">
+        <div class="banner reveal">
+          <img src="img/store.jpg" alt="Inside a clothing store with shelves and racks" loading="lazy">
+          <div class="inner">
+            <p class="eyebrow" style="color:#f4a07c">Our story</p>
+            <h2>From a weekend market stall to a local brand.</h2>
+            <p>Founded in 2025 by passionate creators who wanted comfortable, meaningful fashion for the community.</p>
+            <a class="btn light" href="about.html">Read our story <span class="arr">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="section tight">
+      <div class="container">
+        <div class="sec-head reveal"><div><p class="eyebrow">Customer favourites</p><h2>Everyday essentials</h2></div><a href="shop.html">Shop all</a></div>
+        <div class="grid" id="best"></div>
+      </div>
+    </section>
+
+    <!-- LOOKBOOK STRIP -->
+    <section class="section tight">
+      <div class="container">
+        <div class="sec-head reveal"><div><p class="eyebrow">Style inspiration</p><h2>From the lookbook</h2></div><a href="lookbook.html">Open lookbook</a></div>
+        <div class="strip reveal">
+          <a href="lookbook.html"><img src="img/lb-leather.jpg" alt="Leather jacket look" loading="lazy"></a>
+          <a href="lookbook.html"><img src="img/hoodie-avif.jpg" alt="Brown zip jacket look" loading="lazy"></a>
+          <a href="lookbook.html"><img src="img/lb-camel.jpg" alt="Camel blazer look" loading="lazy"></a>
+          <a href="lookbook.html"><img src="img/hoop-tee.jpg" alt="Oversized tee look" loading="lazy"></a>
+          <a href="lookbook.html"><img src="img/lb-red.jpg" alt="Red tee and jacket look" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="section">
+      <div class="container">
+        <div class="news reveal">
+          <div><h2>Get first dibs on new drops.</h2><p>Join the list for restocks, early access and members-only deals. No spam.</p></div>
+          <form id="news-form" novalidate><input id="news-email" type="email" placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn">Subscribe</button></form>
+          <p class="msg" id="news-msg" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+</body>
+</html>

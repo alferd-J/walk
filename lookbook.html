@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lookbook — WALK Apparel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/logo-mark.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="lookbook">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-head"><div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> / Lookbook</div>
+      <h1>Lookbook</h1>
+      <p>Style inspiration from our seasonal shoot. Tap a photo to view it bigger.</p>
+    </div></section>
+    <div class="container">
+      <div class="masonry" id="masonry"></div>
+    </div>
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo viewer">
+      <img id="lb-img" alt="">
+      <button class="lb-close" aria-label="Close">✕</button>
+      <button class="lb-prev" aria-label="Previous photo">‹</button>
+      <button class="lb-next" aria-label="Next photo">›</button>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+</body>
+</html>
